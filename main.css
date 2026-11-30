@@ -95,7 +95,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 
   .gn-dropdown {
@@ -224,12 +224,13 @@ ul#horizontal li {
 }
 
 .about-profile-image {
-  float: right;
+  float: inline-end;
   width: 260px;
   height: 260px;
   object-fit: cover;
   border-radius: 8px;
-  margin: 0 0 1.5rem 2rem;
+  margin-block: 0 1.5rem;
+  margin-inline: 2rem 0;
 }
 
 @media (max-width: 600px) {
@@ -475,4 +476,16 @@ footer {
     gap: 14px;
     white-space: nowrap;
   }
+}
+
+/* Mirror the physical margins and alignment in the shared Bulma stylesheet. */
+html[dir="rtl"] .has-text-left { text-align: start !important; }
+html[dir="rtl"] .media-left { margin-inline: 0 1rem; }
+html[dir="rtl"] .content :is(ol, ul) { margin-inline: 2em 0; }
+html[dir="rtl"] .table th { text-align: start; }
+
+@media (min-width: 769px) {
+  html[dir="rtl"] .column.is-offset-1 { margin-inline: 8.333333% 0; }
+  html[dir="rtl"] .column.is-offset-2 { margin-inline: 16.666667% 0; }
+  html[dir="rtl"] .column.is-offset-3 { margin-inline: 25% 0; }
 }

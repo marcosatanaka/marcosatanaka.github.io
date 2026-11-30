@@ -14,7 +14,21 @@ LANGUAGES = {
     "en": ("English", "Language", "en-us"),
     "pt-BR": ("Português (Brasil)", "Idioma", "pt-br"),
     "zh-CN": ("简体中文", "语言", "zh-cn"),
+    "de": ("Deutsch", "Sprache", "de-de"),
+    "fr": ("Français", "Langue", "fr-fr"),
+    "es": ("Español", "Idioma", "es-es"),
+    "it": ("Italiano", "Lingua", "it-it"),
+    "ja": ("日本語", "言語", "ja-jp"),
+    "ru": ("Русский", "Язык", "ru-ru"),
+    "ar": ("العربية", "اللغة", "ar-ar"),
+    "nl": ("Nederlands", "Taal", "nl-nl"),
+    "pl": ("Polski", "Język", "pl-pl"),
+    "tr": ("Türkçe", "Dil", "tr-tr"),
+    "ko": ("한국어", "언어", "ko-kr"),
+    "sv": ("Svenska", "Språk", "sv-se"),
+    "da": ("Dansk", "Sprog", "da-dk"),
 }
+RTL_LANGUAGES = {"ar"}
 
 
 class Head(HTMLParser):
@@ -74,7 +88,7 @@ def update_page(html, language, versions):
             head.append(f'    <link rel="alternate" hreflang="{tag}" href="{ORIGIN}{path}">')
             href = escape(relpath(versions[tag], versions[language].parent))
             selected = " selected" if language == tag else ""
-            nav.append(f'                    <option lang="{tag}" value="{href}"{selected}>{label}</option>')
+            nav.append(f'                    <option lang="{tag}" dir="auto" value="{href}"{selected}>{label}</option>')
             if language == tag:
                 fallback.append(f'                <span lang="{tag}" aria-current="page">{label}</span>')
             else:
@@ -91,7 +105,9 @@ def update_page(html, language, versions):
     ])
     if "</head>" not in html or "    </footer>" not in html:
         raise ValueError(f"Expected a head and footer in {versions[language]}")
-    html = re.sub(r'(<html lang=")[^"]+', lambda m: m[1] + language, html, count=1)
+    direction = ' dir="rtl"' if language in RTL_LANGUAGES else ""
+    html = re.sub(r'<html lang="[^"]+"(?: dir="(?:rtl|ltr)")?',
+                  f'<html lang="{language}"{direction}', html, count=1)
     html = html.replace("</head>", "\n".join(head) + "\n</head>", 1)
     if len(versions) > 1:
         html = html.replace("    </footer>", "\n".join(nav) + "\n    </footer>", 1)

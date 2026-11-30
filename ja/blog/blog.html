@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <title>Marcos Tanaka | ブログ</title>
+    <meta name="Description" content="Marcos TanakaはAppleのプラットフォーム用アプリケーションを開発しているソフトウェア開発者である。MusicHarbor、MusicSmart、Play、MusicBoxなどのアプリケーションを開発した。">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../../bulma.min.css">
+    <link rel="stylesheet" href="../../main.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
+    <style>
+        .blog-page-wrapper {
+            background-color: #f5f5f7;
+            min-height: 100vh;
+            padding: 72px 24px 48px;
+        }
+        .blog-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            padding-top: 32px;
+        }
+        .blog-page-title {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1d1d1f;
+            margin-bottom: 24px;
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        @media (max-width: 640px) {
+            .blog-grid { grid-template-columns: 1fr; }
+        }
+        a.blog-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            transition: box-shadow 0.2s;
+        }
+        a.blog-card:hover {
+            box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+        }
+        .blog-card-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+        .blog-card-body {
+            padding: 16px 20px 20px;
+        }
+        .blog-card-category {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.07em;
+            color: #6e6e73;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .blog-card-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1d1d1f;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+        .blog-card-date {
+            font-size: 13px;
+            color: #6e6e73;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+    </style>
+    <link rel="canonical" href="https://marcosatanaka.com/ja/blog/blog.html">
+    <link rel="alternate" hreflang="en" href="https://marcosatanaka.com/blog/blog.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://marcosatanaka.com/pt-br/blog/blog.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://marcosatanaka.com/zh-cn/blog/blog.html">
+    <link rel="alternate" hreflang="de" href="https://marcosatanaka.com/de/blog/blog.html">
+    <link rel="alternate" hreflang="fr" href="https://marcosatanaka.com/fr/blog/blog.html">
+    <link rel="alternate" hreflang="es" href="https://marcosatanaka.com/es/blog/blog.html">
+    <link rel="alternate" hreflang="it" href="https://marcosatanaka.com/it/blog/blog.html">
+    <link rel="alternate" hreflang="ja" href="https://marcosatanaka.com/ja/blog/blog.html">
+    <link rel="alternate" hreflang="ru" href="https://marcosatanaka.com/ru/blog/blog.html">
+    <link rel="alternate" hreflang="ar" href="https://marcosatanaka.com/ar/blog/blog.html">
+    <link rel="alternate" hreflang="nl" href="https://marcosatanaka.com/nl/blog/blog.html">
+    <link rel="alternate" hreflang="pl" href="https://marcosatanaka.com/pl/blog/blog.html">
+    <link rel="alternate" hreflang="tr" href="https://marcosatanaka.com/tr/blog/blog.html">
+    <link rel="alternate" hreflang="ko" href="https://marcosatanaka.com/ko/blog/blog.html">
+    <link rel="alternate" hreflang="sv" href="https://marcosatanaka.com/sv/blog/blog.html">
+    <link rel="alternate" hreflang="da" href="https://marcosatanaka.com/da/blog/blog.html">
+</head>
+<body>
+
+    <nav id="global-nav">
+        <div class="gn-content">
+            <a href="../index.html" class="gn-title"><span class="gn-title-name">Marcos Tanaka</span> <span class="gn-title-sep">&bull;</span> <span class="gn-title-role">Appleプラットフォーム向けアプリ開発者</span></a>
+            <div class="gn-right">
+                <a href="../index.html#musicharbor" class="gn-link">MusicHarbor</a>
+                <a href="../index.html#play" class="gn-link">Play</a>
+                <a href="../index.html#musicsmart" class="gn-link">MusicSmart</a>
+                <a href="../index.html#musicbox" class="gn-link">MusicBox</a>
+                <a href="blog.html" class="gn-link" style="font-weight: 700;">ブログ</a>
+                <a href="../about.html" class="gn-link">プロフィール</a>
+            </div>
+            <button class="gn-hamburger" aria-label="メニュー" onclick="document.getElementById('global-nav').classList.toggle('gn-open')">
+                <svg width="18" height="18" viewBox="0 0 18 18">
+                    <path class="gn-hamburger-top" d="M2 4.5h14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                    <path class="gn-hamburger-bottom" d="M2 13.5h14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+        <div class="gn-dropdown">
+            <a href="../index.html#musicharbor" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicHarbor</a>
+            <a href="../index.html#play" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">Play</a>
+            <a href="../index.html#musicsmart" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicSmart</a>
+            <a href="../index.html#musicbox" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicBox</a>
+            <div class="gn-drop-divider"></div>
+            <a href="blog.html" class="gn-drop-link">ブログ</a>
+            <a href="../about.html" class="gn-drop-link">プロフィール</a>
+        </div>
+    </nav>
+
+    <div class="blog-page-wrapper">
+        <div class="blog-inner">
+            <div style="display: flex; align-items: baseline; margin-bottom: 24px;">
+                <p class="blog-page-title" style="margin-bottom: 0;">ブログ</p>
+                <a href="../../feed.xml" style="margin-left: auto; font-size: 13px; color: #f26522; text-decoration: none; display: flex; align-items: center; gap: 5px; white-space: nowrap;">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="3" cy="11" r="2" fill="#f26522"/>
+                        <path d="M1 5.5C4.58 5.5 8.5 9.42 8.5 13" stroke="#f26522" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                        <path d="M1 1C7.63 1 13 6.37 13 13" stroke="#f26522" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                    </svg>
+                    RSSで購読
+                </a>
+            </div>
+            <div class="blog-grid">
+
+                <a href="../../press-kit/play/whats-new-3.0.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/play/whats-new-3.0/hero.png" alt="赤とオレンジの背景に Play アプリケーションアイコン 3.0 以上" style="object-position: center;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">Play</p>
+                        <p class="blog-card-title">Play 3.0の新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2026年11月2日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicharbor/whats-new-ios-27.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicharbor/whats-new-ios-27/6.jpg" alt="" style="object-position: center 5%;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicHarbor</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 27向けMusicHarborの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2026年9月14日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicsmart/whats-new-ios-27.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicsmart/whats-new-ios-27/2-poster.jpg" alt="" style="object-position: center -30px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicSmart</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 27向けMusicSmartの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2026年9月14日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/play/whats-new-ios-27.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/play/whats-new-ios-27/1-poster.jpg" alt="" style="object-position: center -30px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">Play</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 27向けPlayの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2026年9月14日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicbox/whats-new-ios-27.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicbox/whats-new-ios-27/1-poster.jpg" alt="" style="object-position: center -30px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicBox</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 27向けMusicBoxの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2026年9月14日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicharbor/whats-new-ios-26.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicharbor/whats-new-ios-26/1.png" alt="" style="object-position: center -30px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicHarbor</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 26向けMusicHarborの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2025年9月1日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicsmart/whats-new-ios-26.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicsmart/whats-new-ios-26/1.png" alt="" style="object-position: center -30px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicSmart</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 26向けMusicSmartの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2025年9月1日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/play/whats-new-ios-26.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/play/whats-new-ios-26/1.png" alt="" style="object-position: center -30px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">Play</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 26向けPlayの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2025年9月1日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicbox/whats-new-ios-26.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicbox/whats-new-ios-26/1.png" alt="" style="object-position: center -30px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicBox</p>
+                        <p class="blog-card-title">iOS、iPadOS、macOS 26向けMusicBoxの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2025年9月1日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicharbor/whats-new-5.0.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicharbor/whats-new-5.0/7BAE06B3-CC9B-4994-8C12-A604E0E8F9A5.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicHarbor</p>
+                        <p class="blog-card-title">MusicHarbor 5.0の新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2025年3月19日</p>
+                    </div>
+                </a>
+
+                <a href="../../blog/play-premium-renewals.html" class="blog-card">
+                    <img class="blog-card-img" src="../../blog/app-store.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">Play</p>
+                        <p class="blog-card-title">Playプレミアム</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2024年10月25日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicharbor/whats-new-ios-18.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicharbor/whats-new-ios-18/D4BF04CC1314.png" alt="" style="object-position: center -521px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicHarbor</p>
+                        <p class="blog-card-title">iOS 18、iPadOS 18向けMusicHarborの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2024年8月5日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicsmart/whats-new-ios-18.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicsmart/whats-new-ios-18/4D40C01FCA3F.png" alt="" style="object-position: center -45px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicSmart</p>
+                        <p class="blog-card-title">iOS 18、iPadOS 18、tvOS 18向けMusicSmartの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2024年8月5日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/play/whats-new-ios-18.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/play/whats-new-ios-18/83DBC61DE2D6.png" alt="" style="object-position: center -464px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">Play</p>
+                        <p class="blog-card-title">iOS 18、iPadOS 18向けPlayの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2024年8月5日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicbox/whats-new-ios-18.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicbox/whats-new-ios-18/C92523C41E3D.png" alt="" style="object-position: center -135px;">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicBox</p>
+                        <p class="blog-card-title">iOS 18、iPadOS 18向けMusicBoxの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2024年8月5日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/play/whats-new-2.0.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/play/whats-new-2.0/1.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">Play</p>
+                        <p class="blog-card-title">Play 2.0の新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2023年11月15日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicharbor/whats-new-ios-17.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicharbor/whats-new-ios-17/5.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicHarbor</p>
+                        <p class="blog-card-title">iOS 17、iPadOS 17、macOS Sonoma向けMusicHarborの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2023年8月23日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicsmart/whats-new-ios-17.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicsmart/whats-new-ios-17/6.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicSmart</p>
+                        <p class="blog-card-title">iOS 17、iPadOS 17、macOS Sonoma向けMusicSmartの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2023年8月23日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/play/whats-new-ios-17.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/play/whats-new-ios-17/1.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">Play</p>
+                        <p class="blog-card-title">iOS 17、iPadOS 17、macOS Sonoma向けPlayの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2023年8月23日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicbox/whats-new-ios-17.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicbox/whats-new-ios-17/2.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicBox</p>
+                        <p class="blog-card-title">iOS 17、iPadOS 17、macOS Sonoma向けMusicBoxの新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2023年8月23日</p>
+                    </div>
+                </a>
+
+                <a href="../../press-kit/musicsmart/whats-new-2.0.html" class="blog-card">
+                    <img class="blog-card-img" src="../../press-kit/musicsmart/whats-new-2.0/1.png" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">MusicSmart</p>
+                        <p class="blog-card-title">MusicSmart 2.0の新機能</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2023年5月2日</p>
+                    </div>
+                </a>
+
+                <a href="../../blog/creative-selection.html" class="blog-card">
+                    <img class="blog-card-img" src="https://miro.medium.com/max/1350/1*wOChrQDBSeDL-nDrHmnE5Q.jpeg" alt="">
+                    <div class="blog-card-body">
+                        <p class="blog-card-category">ブログ</p>
+                        <p class="blog-card-title">Creative Selection — Ken Kocienda</p>
+                        <p class="blog-card-date"><i class="far fa-clock"></i> 2018年9月14日</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer sitemap -->
+    <footer style="background-color: #f5f5f7; padding: 40px 0 20px;">
+        <div class="sitemap">
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicHarbor</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/musicharbor/id1440405750" class="sitemap-link">ダウンロード</a>
+                    <a href="../press-kit/musicharbor/musicharbor-press-kit.html" class="sitemap-link">プレスキット</a>
+                    <a href="../../terms/music-harbor.html" class="sitemap-link">利用規約</a>
+                    <a href="../../privacy/music-harbor.html" class="sitemap-link">プライバシーポリシー</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicSmart</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/musicsmart/id1512195368" class="sitemap-link">ダウンロード</a>
+                    <a href="../press-kit/musicsmart/musicsmart-press-kit.html" class="sitemap-link">プレスキット</a>
+                    <a href="../../terms/music-smart.html" class="sitemap-link">利用規約</a>
+                    <a href="../../privacy/music-smart.html" class="sitemap-link">プライバシーポリシー</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">Play</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/id1596506190" class="sitemap-link">ダウンロード</a>
+                    <a href="../press-kit/play/play-press-kit.html" class="sitemap-link">プレスキット</a>
+                    <a href="../../whats-new/play.html" class="sitemap-link">新機能（iOS）</a>
+                    <a href="../../whats-new/play-macos.html" class="sitemap-link">新機能（macOS）</a>
+                    <a href="../../terms/play.html" class="sitemap-link">利用規約</a>
+                    <a href="../../privacy/play.html" class="sitemap-link">プライバシーポリシー</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicBox</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/id1614730313" class="sitemap-link">ダウンロード</a>
+                    <a href="../press-kit/musicbox/musicbox-press-kit.html" class="sitemap-link">プレスキット</a>
+                    <a href="../../whats-new/musicbox-ios.html" class="sitemap-link">新機能（iOS）</a>
+                    <a href="../../whats-new/musicbox-macos.html" class="sitemap-link">新機能（macOS）</a>
+                    <a href="../../terms/musicbox.html" class="sitemap-link">利用規約</a>
+                    <a href="../../privacy/musicbox.html" class="sitemap-link">プライバシーポリシー</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">その他</h4>
+                <div class="sitemap-links">
+                    <a href="../about.html" class="sitemap-link">プロフィール</a>
+                    <a href="blog.html" class="sitemap-link">ブログ</a>
+                    <a href="https://mastodon.social/@mactanaka" rel="me" class="sitemap-link">Mastodon</a>
+                    <a href="https://www.linkedin.com/in/marcosatanaka" class="sitemap-link">LinkedIn</a>
+                    <a href="https://github.com/marcosatanaka" class="sitemap-link">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <nav class="language-switcher" aria-label="言語">
+            <label hidden>言語
+                <select autocomplete="off">
+                    <option lang="en" dir="auto" value="../../blog/blog.html">English</option>
+                    <option lang="pt-BR" dir="auto" value="../../pt-br/blog/blog.html">Português (Brasil)</option>
+                    <option lang="zh-CN" dir="auto" value="../../zh-cn/blog/blog.html">简体中文</option>
+                    <option lang="de" dir="auto" value="../../de/blog/blog.html">Deutsch</option>
+                    <option lang="fr" dir="auto" value="../../fr/blog/blog.html">Français</option>
+                    <option lang="es" dir="auto" value="../../es/blog/blog.html">Español</option>
+                    <option lang="it" dir="auto" value="../../it/blog/blog.html">Italiano</option>
+                    <option lang="ja" dir="auto" value="blog.html" selected>日本語</option>
+                    <option lang="ru" dir="auto" value="../../ru/blog/blog.html">Русский</option>
+                    <option lang="ar" dir="auto" value="../../ar/blog/blog.html">العربية</option>
+                    <option lang="nl" dir="auto" value="../../nl/blog/blog.html">Nederlands</option>
+                    <option lang="pl" dir="auto" value="../../pl/blog/blog.html">Polski</option>
+                    <option lang="tr" dir="auto" value="../../tr/blog/blog.html">Türkçe</option>
+                    <option lang="ko" dir="auto" value="../../ko/blog/blog.html">한국어</option>
+                    <option lang="sv" dir="auto" value="../../sv/blog/blog.html">Svenska</option>
+                    <option lang="da" dir="auto" value="../../da/blog/blog.html">Dansk</option>
+                </select>
+            </label>
+            <div class="language-links">
+                <a href="../../blog/blog.html" lang="en" hreflang="en">English</a>
+                <a href="../../pt-br/blog/blog.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+                <a href="../../zh-cn/blog/blog.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+                <a href="../../de/blog/blog.html" lang="de" hreflang="de">Deutsch</a>
+                <a href="../../fr/blog/blog.html" lang="fr" hreflang="fr">Français</a>
+                <a href="../../es/blog/blog.html" lang="es" hreflang="es">Español</a>
+                <a href="../../it/blog/blog.html" lang="it" hreflang="it">Italiano</a>
+                <span lang="ja" aria-current="page">日本語</span>
+                <a href="../../ru/blog/blog.html" lang="ru" hreflang="ru">Русский</a>
+                <a href="../../ar/blog/blog.html" lang="ar" hreflang="ar">العربية</a>
+                <a href="../../nl/blog/blog.html" lang="nl" hreflang="nl">Nederlands</a>
+                <a href="../../pl/blog/blog.html" lang="pl" hreflang="pl">Polski</a>
+                <a href="../../tr/blog/blog.html" lang="tr" hreflang="tr">Türkçe</a>
+                <a href="../../ko/blog/blog.html" lang="ko" hreflang="ko">한국어</a>
+                <a href="../../sv/blog/blog.html" lang="sv" hreflang="sv">Svenska</a>
+                <a href="../../da/blog/blog.html" lang="da" hreflang="da">Dansk</a>
+            </div>
+            <script src="../../language-switcher.js"></script>
+        </nav>
+    </footer>
+
+    <script>
+    document.querySelectorAll('.sitemap-heading').forEach(function(heading) {
+        heading.addEventListener('click', function() {
+            if (window.innerWidth > 768) return;
+            var column = this.parentElement;
+            column.classList.toggle('sitemap-open');
+        });
+    });
+    </script>
+
+</body>
+</html>
