@@ -452,7 +452,7 @@ footer {
   body { padding-top: 0; }
   #global-nav { position: static; height: auto; }
   .gn-content { flex-wrap: wrap; gap: 8px; padding-block: 10px; }
-  .gn-right { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .gn-right { display: flex; flex-wrap: wrap; max-width: 100%; gap: 4px 16px; }
   .gn-hamburger, .gn-dropdown, .sitemap-heading::after { display: none; }
   .sitemap-links { display: block; padding-bottom: 12px; }
 }

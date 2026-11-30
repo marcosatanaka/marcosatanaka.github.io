@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <title>我的应用｜Marcos Tanaka</title>
+    <meta name="description" content="探索我为 iPhone、iPad、Mac、Apple TV 和 Apple Vision Pro 开发的应用，包括 MusicHarbor、MusicSmart、Play 和 MusicBox。">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../bulma.min.css">
+    <link rel="stylesheet" href="../main.css">
+    <style>
+        .app-image {
+            transition: transform 0.2s ease;
+        }
+
+        .app-card {
+            padding: 1rem;
+            text-align: center;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .app-card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0);
+            transition: background 0.2s;
+            pointer-events: none;
+        }
+
+        .app-card:hover::after {
+            background: rgba(0, 0, 0, 0.05);
+        }
+
+        .device-badge {
+            border: 1px solid currentColor;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-size: 0.7rem;
+            display: inline-block;
+            margin-right: 4px;
+            margin-top: 8px;
+            opacity: 0.8;
+        }
+    </style>
+    <link rel="canonical" href="https://marcosatanaka.com/zh-cn/apps.html">
+    <link rel="alternate" hreflang="en" href="https://marcosatanaka.com/apps.html">
+    <link rel="alternate" hreflang="pt-BR" href="https://marcosatanaka.com/pt-br/apps.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://marcosatanaka.com/zh-cn/apps.html">
+</head>
+
+<body>
+
+    <nav id="global-nav">
+        <div class="gn-content">
+            <a href="index.html" class="gn-title"><span class="gn-title-name">Marcos Tanaka</span> <span class="gn-title-sep">&bull;</span> <span class="gn-title-role">Apple 平台开发者</span></a>
+            <div class="gn-right">
+                <a href="index.html#musicharbor" class="gn-link">MusicHarbor</a>
+                <a href="index.html#play" class="gn-link">Play</a>
+                <a href="index.html#musicsmart" class="gn-link">MusicSmart</a>
+                <a href="index.html#musicbox" class="gn-link">MusicBox</a>
+                <a href="blog/blog.html" class="gn-link">博客</a>
+                <a href="about.html" class="gn-link">关于</a>
+            </div>
+            <button class="gn-hamburger" aria-label="菜单" onclick="document.getElementById('global-nav').classList.toggle('gn-open')">
+                <svg width="18" height="18" viewBox="0 0 18 18">
+                    <path class="gn-hamburger-top" d="M2 4.5h14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                    <path class="gn-hamburger-bottom" d="M2 13.5h14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+        <div class="gn-dropdown">
+            <a href="index.html#musicharbor" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicHarbor</a>
+            <a href="index.html#play" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">Play</a>
+            <a href="index.html#musicsmart" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicSmart</a>
+            <a href="index.html#musicbox" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicBox</a>
+            <div class="gn-drop-divider"></div>
+            <a href="blog/blog.html" class="gn-drop-link">博客</a>
+            <a href="about.html" class="gn-drop-link">关于</a>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h1 class="title has-text-centered is-2 mb-6">我的应用</h1>
+
+            <div class="columns is-multiline is-centered is-gapless">
+                <!-- MusicHarbor -->
+                <div class="column is-half">
+                    <div class="app-card" style="background-color: #ffffff;">
+                        <a href="index.html#musicharbor">
+                            <figure class="image">
+                                <img class="app-image" src="../images/apps/music-harbor.PNG" alt="MusicHarbor">
+                            </figure>
+                            <div class="media mt-4">
+                                <div class="media-left">
+                                    <figure class="image is-64x64">
+                                        <img src="../press-kit/musicharbor/icon_512x512.png" alt="MusicHarbor 图标"
+                                            style="border-radius: 14px;">
+                                    </figure>
+                                </div>
+                                <div class="media-content has-text-left">
+                                    <h2 class="title is-4">MusicHarbor</h2>
+                                    <p class="subtitle is-6 mt-1">关注喜爱的艺人，及时掌握新歌、MV、音乐资讯和演唱会动态。</p>
+                                    <div class="mt-2 has-text-grey-dark">
+                                        <span class="device-badge">iPhone</span>
+                                        <span class="device-badge">iPad</span>
+                                        <span class="device-badge">Mac</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- MusicSmart -->
+                <div class="column is-half">
+                    <div class="app-card" style="background-color: rgba(146, 10, 176, 0.95);">
+                        <a href="index.html#musicsmart">
+                            <figure class="image">
+                                <img class="app-image" src="../images/apps/music-smart.PNG" alt="MusicSmart">
+                            </figure>
+                            <div class="media mt-4">
+                                <div class="media-left">
+                                    <figure class="image is-64x64">
+                                        <img src="../press-kit/musicsmart/icon_512x512.png" alt="MusicSmart 图标"
+                                            style="border-radius: 14px;">
+                                    </figure>
+                                </div>
+                                <div class="media-content has-text-left">
+                                    <h2 class="title is-4 has-text-white">MusicSmart</h2>
+                                    <p class="subtitle is-6 mt-1 has-text-white">查看专辑和歌曲的内页说明，了解参与创作的音乐人。</p>
+                                    <div class="mt-2 has-text-white">
+                                        <span class="device-badge">iPhone</span>
+                                        <span class="device-badge">iPad</span>
+                                        <span class="device-badge">Mac</span>
+                                        <span class="device-badge">Apple TV</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Play -->
+                <div class="column is-half">
+                    <div class="app-card" style="background-color: #FFCECB;">
+                        <a href="index.html#play">
+                            <figure class="image">
+                                <img class="app-image" src="../images/apps/play.png" alt="Play">
+                            </figure>
+                            <div class="media mt-4">
+                                <div class="media-left">
+                                    <figure class="image is-64x64">
+                                        <img src="../press-kit/play/icon_512x512.png" alt="Play 图标"
+                                            style="border-radius: 14px;">
+                                    </figure>
+                                </div>
+                                <div class="media-content has-text-left">
+                                    <h2 class="title is-4">Play</h2>
+                                    <p class="subtitle is-6 mt-1">收藏和整理视频，留待稍后观看。</p>
+                                    <div class="mt-2 has-text-grey-dark">
+                                        <span class="device-badge">iPhone</span>
+                                        <span class="device-badge">iPad</span>
+                                        <span class="device-badge">Mac</span>
+                                        <span class="device-badge">Apple TV</span>
+                                        <span class="device-badge">Apple Vision Pro</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- MusicBox -->
+                <div class="column is-half">
+                    <div class="app-card" style="background-color: #D5D6F2;">
+                        <a href="index.html#musicbox">
+                            <figure class="image">
+                                <img class="app-image" src="../images/apps/musicbox.png" alt="MusicBox">
+                            </figure>
+                            <div class="media mt-4">
+                                <div class="media-left">
+                                    <figure class="image is-64x64">
+                                        <img src="../press-kit/musicbox/icon_512x512.png" alt="MusicBox 图标"
+                                            style="border-radius: 14px;">
+                                    </figure>
+                                </div>
+                                <div class="media-content has-text-left">
+                                    <h2 class="title is-4">MusicBox</h2>
+                                    <p class="subtitle is-6 mt-1">为音乐编目，整理自己的音乐库，重新发现收藏里的好音乐。
+                                    </p>
+                                    <div class="mt-2 has-text-grey-dark">
+                                        <span class="device-badge">iPhone</span>
+                                        <span class="device-badge">iPad</span>
+                                        <span class="device-badge">Mac</span>
+                                        <span class="device-badge">Apple TV</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer sitemap -->
+    <footer style="background-color: #f5f5f7; padding: 40px 0 20px;">
+        <div class="sitemap">
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicHarbor</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/musicharbor/id1440405750" class="sitemap-link">下载</a>
+                    <a href="press-kit/musicharbor/musicharbor-press-kit.html" class="sitemap-link">媒体资料包</a>
+                    <a href="../terms/music-harbor.html" class="sitemap-link">使用条款</a>
+                    <a href="../privacy/music-harbor.html" class="sitemap-link">隐私政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicSmart</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/musicsmart/id1512195368" class="sitemap-link">下载</a>
+                    <a href="press-kit/musicsmart/musicsmart-press-kit.html" class="sitemap-link">媒体资料包</a>
+                    <a href="../terms/music-smart.html" class="sitemap-link">使用条款</a>
+                    <a href="../privacy/music-smart.html" class="sitemap-link">隐私政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">Play</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/id1596506190" class="sitemap-link">下载</a>
+                    <a href="press-kit/play/play-press-kit.html" class="sitemap-link">媒体资料包</a>
+                    <a href="../whats-new/play.html" class="sitemap-link">最新更新 (iOS)</a>
+                    <a href="../whats-new/play-macos.html" class="sitemap-link">最新更新 (macOS)</a>
+                    <a href="../terms/play.html" class="sitemap-link">使用条款</a>
+                    <a href="../privacy/play.html" class="sitemap-link">隐私政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicBox</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/id1614730313" class="sitemap-link">下载</a>
+                    <a href="press-kit/musicbox/musicbox-press-kit.html" class="sitemap-link">媒体资料包</a>
+                    <a href="../whats-new/musicbox-ios.html" class="sitemap-link">最新更新 (iOS)</a>
+                    <a href="../whats-new/musicbox-macos.html" class="sitemap-link">最新更新 (macOS)</a>
+                    <a href="../terms/musicbox.html" class="sitemap-link">使用条款</a>
+                    <a href="../privacy/musicbox.html" class="sitemap-link">隐私政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">其他</h4>
+                <div class="sitemap-links">
+                    <a href="about.html" class="sitemap-link">关于</a>
+                    <a href="blog/blog.html" class="sitemap-link">博客</a>
+                    <a href="https://mastodon.social/@mactanaka" rel="me" class="sitemap-link">Mastodon</a>
+                    <a href="https://www.linkedin.com/in/marcosatanaka" class="sitemap-link">LinkedIn</a>
+                    <a href="https://github.com/marcosatanaka" class="sitemap-link">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <nav class="language-switcher" aria-label="语言">
+            <label hidden>语言
+                <select autocomplete="off">
+                    <option lang="en" value="../apps.html">English</option>
+                    <option lang="pt-BR" value="../pt-br/apps.html">Português (Brasil)</option>
+                    <option lang="zh-CN" value="apps.html" selected>简体中文</option>
+                </select>
+            </label>
+            <div class="language-links">
+                <a href="../apps.html" lang="en" hreflang="en">English</a>
+                <a href="../pt-br/apps.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+                <span lang="zh-CN" aria-current="page">简体中文</span>
+            </div>
+            <script src="../language-switcher.js"></script>
+        </nav>
+    </footer>
+
+    <script>
+    document.querySelectorAll('.sitemap-heading').forEach(function(heading) {
+        heading.addEventListener('click', function() {
+            if (window.innerWidth > 768) return;
+            var column = this.parentElement;
+            column.classList.toggle('sitemap-open');
+        });
+    });
+    </script>
+
+</body>
+
+</html>
