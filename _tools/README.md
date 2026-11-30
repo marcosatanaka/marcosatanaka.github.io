@@ -10,7 +10,7 @@ The repository contains the HTML served by GitHub Pages. Edit each language vers
 
 ## Translation conventions
 
-The current site languages cover the homepage, app catalog, previous work, bio, blog index, and six press kits. The language registry lists their tags and native names. The Chinese MusicHarbor kit has its own iPhone and iPad screenshots, downloadable archive, and mainland China pricing. Preserve those when updating the kit. To identify existing translations for an English page, look for its relative path in the locale directories. The old Chinese press-kit URL redirects to its new location.
+The current site languages cover the homepage, app catalog, previous work, bio, blog index, and six press kits. The language registry lists their tags and native names. The Simplified Chinese MusicHarbor kit has its own iPhone and iPad screenshots, downloadable archive, and mainland China pricing. Preserve those when updating that kit. Traditional Chinese uses the script tag `zh-Hant` under `/zh-hant/`, the `zh-tw` badge artwork, and the shared screenshots and US pricing. To identify existing translations for an English page, look for its relative path in the locale directories. The old Chinese press-kit URL redirects to its new location.
 
 Preserve the author’s voice, product names, factual claims, and release dates. Translate titles, descriptions, social metadata, meaningful image descriptions, and accessible control labels. Keep quoted prices in their original market and currency, label US prices clearly, and verify any new local price with an authoritative source. Flag conflicting source facts in the handoff.
 

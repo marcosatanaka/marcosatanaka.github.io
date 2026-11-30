@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <title>Marcos Tanaka | Apple 平台開發者</title>
+    <meta name="Description" content="Marcos Tanaka 自 2018 年起為 Apple 平台開發 App，作品包括 MusicHarbor、MusicSmart、Play 和 MusicBox。">
+    <meta name="keywords" content="新歌, 音樂, 發行, iOS, iPadOS, macOS, App">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Open Graph -->
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:title" content="Marcos Tanaka | Apple 平台開發者">
+    <meta property="og:description" content="Marcos Tanaka 自 2018 年起為 Apple 平台開發 App，作品包括 MusicHarbor、MusicSmart、Play 和 MusicBox。">
+    <meta property="og:image" content="https://marcosatanaka.com/images/me.png">
+    <meta property="og:url" content="https://marcosatanaka.com/zh-hant/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Marcos Tanaka | Apple 平台開發者">
+    <meta name="twitter:site" content="@mactanaka">
+    <meta name="twitter:creator" content="@mactanaka">
+    <meta name="twitter:description" content="Marcos Tanaka 自 2018 年起為 Apple 平台開發 App，作品包括 MusicHarbor、MusicSmart、Play 和 MusicBox。">
+    <meta name="twitter:image" content="https://marcosatanaka.com/images/me.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "name": "Marcos Tanaka",
+          "url": "https://marcosatanaka.com/zh-hant/",
+          "sameAs": [
+            "https://mastodon.social/@mactanaka",
+            "https://linkedin.com/in/marcosatanaka",
+            "https://github.com/marcosatanaka"
+          ],
+          "jobTitle": "Apple 平台開發者",
+          "image": "https://marcosatanaka.com/images/me.png"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "MusicHarbor",
+          "operatingSystem": "iOS, iPadOS, macOS",
+          "applicationCategory": "MusicApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Play",
+          "operatingSystem": "iOS, iPadOS, macOS, tvOS, visionOS",
+          "applicationCategory": "UtilityApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "MusicSmart",
+          "operatingSystem": "iOS, iPadOS, macOS",
+          "applicationCategory": "MusicApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "MusicBox",
+          "operatingSystem": "iOS, iPadOS, macOS",
+          "applicationCategory": "MusicApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Cent",
+          "operatingSystem": "iOS, iPadOS, macOS",
+          "applicationCategory": "UtilityApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="../bulma.min.css">
+    <link rel="stylesheet" href="../main.css">
+    <link rel="stylesheet" href="../press.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
+    <link rel="canonical" href="https://marcosatanaka.com/zh-hant/">
+    <link rel="alternate" hreflang="en" href="https://marcosatanaka.com/">
+    <link rel="alternate" hreflang="pt-BR" href="https://marcosatanaka.com/pt-br/">
+    <link rel="alternate" hreflang="zh-CN" href="https://marcosatanaka.com/zh-cn/">
+    <link rel="alternate" hreflang="de" href="https://marcosatanaka.com/de/">
+    <link rel="alternate" hreflang="fr" href="https://marcosatanaka.com/fr/">
+    <link rel="alternate" hreflang="es" href="https://marcosatanaka.com/es/">
+    <link rel="alternate" hreflang="it" href="https://marcosatanaka.com/it/">
+    <link rel="alternate" hreflang="ja" href="https://marcosatanaka.com/ja/">
+    <link rel="alternate" hreflang="ru" href="https://marcosatanaka.com/ru/">
+    <link rel="alternate" hreflang="ar" href="https://marcosatanaka.com/ar/">
+    <link rel="alternate" hreflang="nl" href="https://marcosatanaka.com/nl/">
+    <link rel="alternate" hreflang="pl" href="https://marcosatanaka.com/pl/">
+    <link rel="alternate" hreflang="tr" href="https://marcosatanaka.com/tr/">
+    <link rel="alternate" hreflang="ko" href="https://marcosatanaka.com/ko/">
+    <link rel="alternate" hreflang="sv" href="https://marcosatanaka.com/sv/">
+    <link rel="alternate" hreflang="da" href="https://marcosatanaka.com/da/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://marcosatanaka.com/zh-hant/">
+    <link rel="alternate" hreflang="vi" href="https://marcosatanaka.com/vi/">
+    <link rel="alternate" hreflang="id" href="https://marcosatanaka.com/id/">
+    <link rel="alternate" hreflang="hi" href="https://marcosatanaka.com/hi/">
+    <link rel="alternate" hreflang="uk" href="https://marcosatanaka.com/uk/">
+    <link rel="alternate" hreflang="th" href="https://marcosatanaka.com/th/">
+</head>
+
+<body>
+
+    <nav id="global-nav">
+        <div class="gn-content">
+            <a href="#" class="gn-title"><span class="gn-title-name">Marcos Tanaka</span> <span class="gn-title-sep">&bull;</span> <span class="gn-title-role">Apple 平台開發者</span></a>
+            <div class="gn-right">
+                <a href="#musicharbor" class="gn-link">MusicHarbor</a>
+                <a href="#play" class="gn-link">Play</a>
+                <a href="#musicsmart" class="gn-link">MusicSmart</a>
+                <a href="#musicbox" class="gn-link">MusicBox</a>
+                <a href="blog/blog.html" class="gn-link">部落格</a>
+                <a href="about.html" class="gn-link">關於我</a>
+            </div>
+            <button class="gn-hamburger" aria-label="選單" onclick="document.getElementById('global-nav').classList.toggle('gn-open')">
+                <svg width="18" height="18" viewBox="0 0 18 18">
+                    <path class="gn-hamburger-top" d="M2 4.5h14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                    <path class="gn-hamburger-bottom" d="M2 13.5h14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+        <div class="gn-dropdown">
+            <a href="#musicharbor" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicHarbor</a>
+            <a href="#play" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">Play</a>
+            <a href="#musicsmart" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicSmart</a>
+            <a href="#musicbox" class="gn-drop-link" onclick="document.getElementById('global-nav').classList.remove('gn-open')">MusicBox</a>
+            <div class="gn-drop-divider"></div>
+            <a href="blog/blog.html" class="gn-drop-link">部落格</a>
+            <a href="about.html" class="gn-drop-link">關於我</a>
+        </div>
+    </nav>
+
+    <!-- MUSICHARBOR -->
+
+    <section class="hero" style="padding-top: 0px;" id="musicharbor">
+        <div class="hero-body">
+            <div class="columns">
+                <div class="column is-12">
+                    <figure class="image">
+                        <img alt="iPhone、iPad 和 Mac 上的 MusicHarbor 畫面" src="../images/apps/music-harbor.PNG">
+                    </figure>
+                    <section class="section has-text-centered">
+                        <h2 class="title is-3">MusicHarbor</h2>
+                        <div class="columns">
+                            <div class="column is-6 is-offset-3">
+                                <p>MusicHarbor 是一款獲獎 App，讓你掌握喜愛的藝人與唱片公司的<strong>最新作品、MV、新聞與演唱會消息</strong>。獲 MacStories Selects 選為 2020 年<a class="underlined" href="https://www.macstories.net/stories/macstories-selects-2020-recognizing-the-best-apps-of-the-year/#app-of-the-year">年度最佳 App</a>。</p>
+                            </div>
+                        </div>
+                        <a href="https://apps.apple.com/us/app/musicharbor/id1440405750">
+                            <img class="app-store-badge" alt="在 App Store 下載 MusicHarbor" src="../images/app-store-badges/zh-tw/white.svg">
+                        </a>
+                        <a href="press-kit/musicharbor/musicharbor-press-kit.html" aria-label="MusicHarbor 媒體資料">
+                            <span class="localized-badge light"><img src="../images/press-kit-icon.svg" alt="">媒體資料</span>
+                        </a>
+                    </section>
+                </div>
+            </div>
+
+            <div class="has-text-centered" style="padding-bottom: 2em">
+                <h3 class="title is-4 ">大家怎麼說？</h3>
+            </div>
+
+            <!-- WHAT’S EVERYONE SAYING -->
+
+            <div class="container">
+                <!-- LINE 1 -->
+
+                <div class="columns">
+                    <div class="column">
+                        <div class="card card-inset">
+                            <a href="https://9to5mac.com/2018/11/21/follow-apple-music-artists/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/9to5mac.png" class="round-corners-press-logo" alt="9to5Mac 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">9to5Mac</p>
+                                            <p class="subtitle is-6 has-text-dark">Bradley Chambers</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「[MusicHarbor] 把你需要它做的事做得非常好。追蹤藝人很簡單，之後也能隨時掌握他們的動態。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card card-inset">
+                            <a href="https://www.macstories.net/stories/macstories-selects-2019-recognizing-the-best-apps-of-the-year/#app-of-the-year-runner-up">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/macstories.jpg" class="round-corners-press-logo" alt="MacStories 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">MacStories</p>
+                                            <p class="subtitle is-6 has-text-dark">Federico Viticci</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「如果你在意新發行的音樂，想跟上喜愛藝人的動態，你就需要 MusicHarbor。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card card-inset">
+                            <a href="https://twit.tv/shows/ios-today/episodes/481">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/ios-today.jpg" class="round-corners-press-logo" alt="iOS Today 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">iOS Today</p>
+                                            <p class="subtitle is-6 has-text-dark">Mikah Sargent</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「對於想找喜愛藝人新作的人來說，這款 App 很棒。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LINE 2 -->
+
+                <div class="columns">
+
+                    <div class="column">
+                        <div class="card card-inset">
+                            <a href="https://thesweetsetup.com/apps-we-love-musicharbor-get-notified-of-the-new-music-you-actually-want/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/the-sweet-setup.png" class="round-corners-press-logo" alt="The Sweet Setup 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">The Sweet Setup</p>
+
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「我找到了好幾張已經發行的新專輯，竟然都不知道它們出了。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card card-inset">
+                            <a href="https://www.gq-magazine.co.uk/gallery/best-iphone-ipad-apps?image=60635a3c650d793eef7fec2c">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/british-gq.jpg" class="round-corners-press-logo" alt="British GQ 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">British GQ</p>
+                                            <p class="subtitle is-6 has-text-dark">Craig Grannell</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p>入選榜單 <em>「49 款各有所長的最佳 iPhone 與 iPad App」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card card-inset">
+                            <a href="https://apps.apple.com/us/story/id1624968195">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/app-store-twitter.png" class="round-corners-press-logo" alt="App Store 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">App Store</p>
+                                            <p class="subtitle is-6 has-text-dark">編輯精選</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「有了 MusicHarbor，就像多了一位私人音樂助理。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card card-inset">
+                            <a href="https://www.imore.com/big-new-musicharbor-update-means-you-can-follow-record-labels-and-more">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/imore.jpg" class="round-corners-press-logo" alt="iMore 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">iMore</p>
+                                            <p class="subtitle is-6 has-text-dark">Oliver Haslam</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「再也不錯過新歌。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLAY -->
+
+    <section class="hero is-warning" style="background-color: #FFCECB; padding-top: 0px;" id="play">
+        <div class="hero-body">
+            <div class="columns">
+                <div class="column is-12">
+                    <figure class="image">
+                        <img alt="Play 的螢幕截圖" src="../images/apps/play.png">
+                    </figure>
+                    <section class="section has-text-centered">
+                        <h2 class="title is-3">Play</h2>
+                        <div class="columns">
+                            <div class="column is-offset-3 is-6">
+                                <p class="has-text-centered">用 Play 在 iPhone、iPad、Mac、Apple TV 和 Apple Vision Pro 上<strong>收藏與整理影片、追蹤喜愛的頻道，依自己的喜好調整播放方式</strong>。Play 榮獲 MacStories Selects 2024 年<a class="underlined" href="https://www.macstories.net/stories/macstories-selects-2024-recognizing-the-best-apps-of-the-year/#readers-choice">讀者票選獎</a>與<a class="underlined" href="https://www.macstories.net/stories/macstories-selects-2024-recognizing-the-best-apps-of-the-year/#best-new-feature">最佳新功能獎</a>。</p>
+                            </div>
+                        </div>
+                        <a href="https://apps.apple.com/us/app/id1596506190">
+                            <img class="app-store-badge" alt="在 App Store 下載 Play" src="../images/app-store-badges/zh-tw/black.svg">
+                        </a>
+                        <a href="press-kit/play/play-press-kit.html" aria-label="Play 媒體資料">
+                            <span class="localized-badge"><img src="../images/press-kit-icon.svg" alt="">媒體資料</span>
+                        </a>
+                    </section>
+                </div>
+            </div>
+
+            <div class="has-text-centered" style="padding-bottom: 2em">
+                <h3 class="title is-4 ">大家怎麼說？</h3>
+            </div>
+
+            <!-- WHAT’S EVERYONE SAYING -->
+
+            <div class="container">
+                <!-- LINE 1 -->
+
+                <div class="columns">
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://daringfireball.net/linked/2023/04/17/play">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/daring-fireball.jpg" class="round-press-logo" alt="Daring Fireball 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">Daring Fireball</p>
+                                            <p class="subtitle is-6 has-text-dark">John Gruber</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「Play 在 Apple TV 上也很好用。我在 Mac 和 iPhone 上把影片加入待播清單，晚點再用電視看。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://www.theverge.com/23984296/youtube-tweaks-apps-extensions-cybertruck-spotify-wrapped-obliterated-netflix">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/theverge.jpg" class="round-press-logo" alt="The Verge 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">The Verge</p>
+                                            <p class="subtitle is-6 has-text-dark">David Pierce</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「這比在 YouTube App 裡費心管理影片庫好用多了。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://www.macstories.net/reviews/play-a-fantastic-utility-for-saving-and-organizing-youtube-videos-for-later/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/macstories.jpg" class="round-press-logo" alt="MacStories 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">MacStories</p>
+                                            <p class="subtitle is-6 has-text-dark">John Voorhees</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「Play 就是個好例子，說明專為一件事打造的 App 往往比通用工具更出色。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LINE 2 -->
+
+                <div class="columns">
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://appadvice.com/post/bookmark-youtube-videos-to-watch-later-with-the-new-app-play/773234">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/appadvice.png" class="round-press-logo" alt="AppAdvice 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">AppAdvice</p>
+                                            <p class="subtitle is-6 has-text-dark">Brent Dirks</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「Play 簡單易用，而且會在你所有的 Apple 裝置間同步。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://9to5mac.com/2022/02/11/play-app-lets-you-access-youtube-videos-directly-from-your-home-screen/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/9to5mac.png" class="round-press-logo" alt="9to5Mac 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">9to5Mac</p>
+                                            <p class="subtitle is-6 has-text-dark">Filipe Espósito</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「在主畫面就能查看並開啟收藏的影片。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://www.imore.com/play-app-saving-youtube-videos-you-want-watch-later">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/imore.jpg" class="round-press-logo" alt="iMore 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">iMore</p>
+                                            <p class="subtitle is-6 has-text-dark">Oliver Haslam</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「你再也不會想用 YouTube 的「稍後觀看」了。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MUSICSMART -->
+
+    <section class="hero is-primary" style="background-color: rgba(146, 10, 176, 0.95); padding-top: 0px;" id="musicsmart">
+        <div class="hero-body">
+            <div class="columns">
+                <div class="column is-10 is-offset-1">
+                    <figure class="image">
+                        <img alt="MusicSmart 在多支 iPhone 上的畫面" src="../images/apps/music-smart.PNG">
+                    </figure>
+                    <section class="section has-text-centered">
+                        <h2 class="title is-3">MusicSmart</h2>
+                        <div class="columns">
+                            <div class="column is-offset-3 is-6">
+                                <p class="has-text-centered">透過 MusicSmart 的<strong>製作名單與專輯解說</strong>，認識喜愛音樂背後的人，探索每首歌的故事與創作過程。</p>
+                            </div>
+                        </div>
+                        <a href="https://apps.apple.com/us/app/musicsmart/id1512195368">
+                            <img class="app-store-badge" alt="在 App Store 下載 MusicSmart" src="../images/app-store-badges/zh-tw/white.svg">
+                        </a>
+                        <a href="press-kit/musicsmart/musicsmart-press-kit.html" aria-label="MusicSmart 媒體資料">
+                            <span class="localized-badge light"><img src="../images/press-kit-icon.svg" alt="">媒體資料</span>
+                        </a>
+                    </section>
+                </div>
+            </div>
+
+            <div class="has-text-centered" style="padding-bottom: 2em">
+                <h3 class="title is-4 ">大家怎麼說？</h3>
+            </div>
+
+            <!-- WHAT’S EVERYONE SAYING -->
+
+            <div class="container">
+                <!-- LINE 1 -->
+
+                <div class="columns">
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://www.macstories.net/reviews/musicsmart-puts-the-spotlight-on-music-credits/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/macstories.jpg" class="round-press-logo" alt="MacStories 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">MacStories</p>
+                                            <p class="subtitle is-6 has-text-dark">Federico Viticci</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「MusicSmart 一推出，立刻就成了今年我最喜歡的新 App。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://9to5mac.com/2020/05/19/musicsmart-apple-music-app/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/9to5mac.png" class="round-press-logo" alt="9to5Mac 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">9to5Mac</p>
+                                            <p class="subtitle is-6 has-text-dark">Chance Miller</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「以前買實體唱片時附的內頁說明，現在真的有了數位版。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://chorus.fm/linked/musicsmart-puts-the-spotlight-on-music-credits/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/chorusfm.png" class="round-press-logo" alt="Chorus.fm 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">Chorus.fm</p>
+                                            <p class="subtitle is-6 has-text-dark">Jason Tate</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「想深入了解一首歌的製作名單，這真的是個很棒的幫手。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LINE 2 -->
+
+                <div class="columns">
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://macmagazine.uol.com.br/post/2020/05/21/aplicativo-brasileiro-musicsmart-traz-detalhes-aprofundados-sobre-as-cancoes-do-apple-music/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/macmagazine.png" class="round-press-logo" alt="MacMagazine 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">MacMagazine</p>
+                                            <p class="subtitle is-6 has-text-dark">Bruno Santana</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「[MusicSmart] 為 Apple Music 資料庫中的每一首歌整理了完整資訊。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://inside.com/campaigns/inside-music-23226/sections/q-a-with-musicsmart-app-developer-194168">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/inside-music.jpg" class="round-press-logo" alt="Inside Music 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">Inside Music</p>
+                                            <p class="subtitle is-6 has-text-dark">Tyler Hayes</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「對音樂業界的人來說，這樣的 App 可能幫得上大忙；對愛樂者來說，用起來就是一種享受。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://musically.com/2020/05/20/musicsmart-app-offers-detailed-liner-notes-for-apple-music/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/music-ally.jpg" class="round-press-logo" alt="Music Ally 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">Music Ally</p>
+                                            <p class="subtitle is-6 has-text-dark">Stuart Dredge</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「這個點子很好，而且已經有至少一位 Apple Music 員工在社群媒體上稱讚過了。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MUSICBOX -->
+
+    <section class="hero is-warning" style="background-color: #D5D6F2; padding-top: 0px;" id="musicbox">
+        <div class="hero-body">
+            <div class="columns">
+                <div class="column is-12">
+                    <figure class="image">
+                        <img alt="MusicBox 的螢幕截圖" src="../images/apps/musicbox.png">
+                    </figure>
+                    <section class="section has-text-centered">
+                        <h2 class="title is-3">MusicBox</h2>
+                        <div class="columns">
+                            <div class="column is-offset-3 is-6">
+                                <p class="has-text-centered">MusicBox 讓你<strong>為音樂建立目錄、整理收藏，重新發現資料庫裡的好音樂</strong>。你可以替專輯加標籤、為最愛評分、寫筆記、編輯後設資料，還能建立智慧型選集。獲 <a class="underlined" href="https://www.macstories.net/stories/macstories-selects-2022-recognizing-the-best-apps-of-the-year/#best-new-app">MacStories Selects</a> 選為 2022 年最佳新 App。</p>
+                            </div>
+                        </div>
+                        <a href="https://apps.apple.com/us/app/id1614730313">
+                            <img class="app-store-badge" alt="在 App Store 下載 MusicBox" src="../images/app-store-badges/zh-tw/black.svg">
+                        </a>
+                        <a href="press-kit/musicbox/musicbox-press-kit.html" aria-label="MusicBox 媒體資料">
+                            <span class="localized-badge"><img src="../images/press-kit-icon.svg" alt="">媒體資料</span>
+                        </a>
+                    </section>
+                </div>
+            </div>
+
+            <div class="has-text-centered" style="padding-bottom: 2em">
+                <h3 class="title is-4 ">大家怎麼說？</h3>
+            </div>
+
+            <!-- WHAT’S EVERYONE SAYING -->
+
+            <div class="container">
+                <div class="columns">
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://www.macstories.net/reviews/musicbox-review-the-listen-later-music-app-ive-been-waiting-for/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/macstories.jpg" class="round-press-logo" alt="MacStories 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">MacStories</p>
+                                            <p class="subtitle is-6 has-text-dark">Federico Viticci</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「現在很少有新 App 能讓我這麼興奮了。碰到的時候，我就知道自己發現了特別的東西。MusicBox 就是其中之一。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://9to5mac.com/2022/05/24/keep-track-songs-to-listen-later-musicbox/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/9to5mac.png" class="round-press-logo" alt="9to5Mac 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">9to5Mac</p>
+                                            <p class="subtitle is-6 has-text-dark">Filipe Espósito</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「如果當下因故不能播放那首歌呢？有了新的 MusicBox App，終於可以把想聽的歌留到之後再聽。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://www.imore.com/musicbox-hot-new-listen-later-app-you-didnt-know-you-needed">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/imore.jpg" class="round-press-logo" alt="iMore 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">iMore</p>
+                                            <p class="subtitle is-6 has-text-dark">Oliver Haslam</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「如果你想像過一款把「稍後閱讀」搬到音樂上的 App，那就是 MusicBox。對樂迷來說，它甚至可能是好一陣子以來下載過最好用的 iPhone、iPad 和 Mac App！」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LINE 2 -->
+
+                <div class="columns">
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://appadvice.com/post/musicbox-is-a-great-listen-later-app-for-songs-and-albums/1614730313/449185656">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/appadvice.png" class="round-press-logo" alt="AppAdvice 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">AppAdvice</p>
+                                            <p class="subtitle is-6 has-text-dark">Brent Dirks</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「你大概聽過「稍後閱讀」App，可以把文章留著，等有空再讀。MusicBox 把這個概念帶到了音樂上。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://macmagazine.com.br/post/2022/05/25/musicbox-facilita-salvar-musicas-para-ouvir-depois/">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/macmagazine.png" class="round-press-logo" alt="MacMagazine 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">MacMagazine</p>
+                                            <p class="subtitle is-6 has-text-dark">Douglas Nascimento</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「[MusicBox] 是收藏專輯和歌曲、留待日後聆聽的好工具。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <a href="https://youtu.be/9Vr6X_Xdhc4?si=ZTUe12tX8veMfiNw&t=28">
+                                <div class="card-content">
+                                    <div class="media">
+                                        <div class="media-left">
+                                            <figure class="image is-48x48">
+                                                <img src="../images/logos/snazzy-labs.jpg" class="round-press-logo" alt="Snazzy Labs 標誌">
+                                            </figure>
+                                        </div>
+                                        <div class="media-content">
+                                            <p class="title is-4 has-text-dark">Snazzy Labs</p>
+                                            <p class="subtitle is-6 has-text-dark">Quinn Nelson</p>
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <p><em>「想先把音樂存起來，又還不想加入資料庫，[MusicBox] 就很適合。」</em></p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer sitemap -->
+    <footer style="background-color: #f5f5f7; padding: 40px 0 20px;">
+        <div class="sitemap">
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicHarbor</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/musicharbor/id1440405750" class="sitemap-link">下載</a>
+                    <a href="press-kit/musicharbor/musicharbor-press-kit.html" class="sitemap-link">媒體資料</a>
+                    <a href="../terms/music-harbor.html" class="sitemap-link">使用條款</a>
+                    <a href="../privacy/music-harbor.html" class="sitemap-link">隱私權政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicSmart</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/musicsmart/id1512195368" class="sitemap-link">下載</a>
+                    <a href="press-kit/musicsmart/musicsmart-press-kit.html" class="sitemap-link">媒體資料</a>
+                    <a href="../terms/music-smart.html" class="sitemap-link">使用條款</a>
+                    <a href="../privacy/music-smart.html" class="sitemap-link">隱私權政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">Play</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/id1596506190" class="sitemap-link">下載</a>
+                    <a href="press-kit/play/play-press-kit.html" class="sitemap-link">媒體資料</a>
+                    <a href="../whats-new/play.html" class="sitemap-link">iOS 版新功能</a>
+                    <a href="../whats-new/play-macos.html" class="sitemap-link">macOS 版新功能</a>
+                    <a href="../terms/play.html" class="sitemap-link">使用條款</a>
+                    <a href="../privacy/play.html" class="sitemap-link">隱私權政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">MusicBox</h4>
+                <div class="sitemap-links">
+                    <a href="https://apps.apple.com/us/app/id1614730313" class="sitemap-link">下載</a>
+                    <a href="press-kit/musicbox/musicbox-press-kit.html" class="sitemap-link">媒體資料</a>
+                    <a href="../whats-new/musicbox-ios.html" class="sitemap-link">iOS 版新功能</a>
+                    <a href="../whats-new/musicbox-macos.html" class="sitemap-link">macOS 版新功能</a>
+                    <a href="../terms/musicbox.html" class="sitemap-link">使用條款</a>
+                    <a href="../privacy/musicbox.html" class="sitemap-link">隱私權政策</a>
+                </div>
+            </div>
+            <div class="sitemap-column">
+                <h4 class="sitemap-heading">其他連結</h4>
+                <div class="sitemap-links">
+                    <a href="about.html" class="sitemap-link">關於我</a>
+                    <a href="blog/blog.html" class="sitemap-link">部落格</a>
+                    <a href="https://mastodon.social/@mactanaka" rel="me" class="sitemap-link">Mastodon</a>
+                    <a href="https://www.linkedin.com/in/marcosatanaka" class="sitemap-link">LinkedIn</a>
+                    <a href="https://github.com/marcosatanaka" class="sitemap-link">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <nav class="language-switcher" aria-label="語言">
+            <label hidden>語言
+                <select autocomplete="off">
+                    <option lang="en" dir="auto" value="../index.html">English</option>
+                    <option lang="pt-BR" dir="auto" value="../pt-br/index.html">Português (Brasil)</option>
+                    <option lang="zh-CN" dir="auto" value="../zh-cn/index.html">简体中文</option>
+                    <option lang="de" dir="auto" value="../de/index.html">Deutsch</option>
+                    <option lang="fr" dir="auto" value="../fr/index.html">Français</option>
+                    <option lang="es" dir="auto" value="../es/index.html">Español</option>
+                    <option lang="it" dir="auto" value="../it/index.html">Italiano</option>
+                    <option lang="ja" dir="auto" value="../ja/index.html">日本語</option>
+                    <option lang="ru" dir="auto" value="../ru/index.html">Русский</option>
+                    <option lang="ar" dir="auto" value="../ar/index.html">العربية</option>
+                    <option lang="nl" dir="auto" value="../nl/index.html">Nederlands</option>
+                    <option lang="pl" dir="auto" value="../pl/index.html">Polski</option>
+                    <option lang="tr" dir="auto" value="../tr/index.html">Türkçe</option>
+                    <option lang="ko" dir="auto" value="../ko/index.html">한국어</option>
+                    <option lang="sv" dir="auto" value="../sv/index.html">Svenska</option>
+                    <option lang="da" dir="auto" value="../da/index.html">Dansk</option>
+                    <option lang="zh-Hant" dir="auto" value="index.html" selected>繁體中文</option>
+                    <option lang="vi" dir="auto" value="../vi/index.html">Tiếng Việt</option>
+                    <option lang="id" dir="auto" value="../id/index.html">Bahasa Indonesia</option>
+                    <option lang="hi" dir="auto" value="../hi/index.html">हिन्दी</option>
+                    <option lang="uk" dir="auto" value="../uk/index.html">Українська</option>
+                    <option lang="th" dir="auto" value="../th/index.html">ไทย</option>
+                </select>
+            </label>
+            <div class="language-links">
+                <a href="../index.html" lang="en" hreflang="en">English</a>
+                <a href="../pt-br/index.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+                <a href="../zh-cn/index.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+                <a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+                <a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+                <a href="../es/index.html" lang="es" hreflang="es">Español</a>
+                <a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+                <a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+                <a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+                <a href="../ar/index.html" lang="ar" hreflang="ar">العربية</a>
+                <a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+                <a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+                <a href="../tr/index.html" lang="tr" hreflang="tr">Türkçe</a>
+                <a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+                <a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+                <a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+                <span lang="zh-Hant" aria-current="page">繁體中文</span>
+                <a href="../vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a>
+                <a href="../id/index.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+                <a href="../hi/index.html" lang="hi" hreflang="hi">हिन्दी</a>
+                <a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+                <a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+            </div>
+            <script src="../language-switcher.js"></script>
+        </nav>
+    </footer>
+
+    <script>
+    document.querySelectorAll('.sitemap-heading').forEach(function(heading) {
+        heading.addEventListener('click', function() {
+            if (window.innerWidth > 768) return;
+            var column = this.parentElement;
+            column.classList.toggle('sitemap-open');
+        });
+    });
+    </script>
+
+</body>
+
+</html>

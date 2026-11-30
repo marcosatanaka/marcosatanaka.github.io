@@ -27,6 +27,12 @@ LANGUAGES = {
     "ko": ("한국어", "언어", "ko-kr"),
     "sv": ("Svenska", "Språk", "sv-se"),
     "da": ("Dansk", "Sprog", "da-dk"),
+    "zh-Hant": ("繁體中文", "語言", "zh-tw"),
+    "vi": ("Tiếng Việt", "Ngôn ngữ", "vi-vn"),
+    "id": ("Bahasa Indonesia", "Bahasa", "id-id"),
+    "hi": ("हिन्दी", "भाषा", "hi-in"),
+    "uk": ("Українська", "Мова", "uk-ua"),
+    "th": ("ไทย", "ภาษา", "th-th"),
 }
 RTL_LANGUAGES = {"ar"}
 

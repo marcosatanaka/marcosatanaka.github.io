@@ -19,6 +19,12 @@
     <loc>https://marcosatanaka.com/fr/about.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/hi/about.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/about.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/it/about.html</loc>
   </url>
   <url>
@@ -43,10 +49,22 @@
     <loc>https://marcosatanaka.com/sv/about.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/about.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/about.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/about.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/about.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/about.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/about.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/apps.html</loc>
@@ -65,6 +83,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/apps.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/apps.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/apps.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/apps.html</loc>
@@ -91,10 +115,22 @@
     <loc>https://marcosatanaka.com/sv/apps.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/apps.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/apps.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/apps.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/apps.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/apps.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/apps.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/blog/blog.html</loc>
@@ -113,6 +149,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/blog/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/blog/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/blog/blog.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/blog/blog.html</loc>
@@ -139,10 +181,22 @@
     <loc>https://marcosatanaka.com/sv/blog/blog.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/blog/blog.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/blog/blog.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/blog/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/blog/blog.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/blog/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/blog/blog.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/</loc>
@@ -158,6 +212,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/</loc>
@@ -187,10 +247,22 @@
     <loc>https://marcosatanaka.com/sv/</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/more.html</loc>
@@ -206,6 +278,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/more.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/more.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/more.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/more.html</loc>
@@ -235,10 +313,22 @@
     <loc>https://marcosatanaka.com/sv/more.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/more.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/more.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/more.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/more.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/more.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/more.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/press-kit/cent/cent-press-kit.html</loc>
@@ -254,6 +344,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/press-kit/cent/cent-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/press-kit/cent/cent-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/press-kit/cent/cent-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/press-kit/cent/cent-press-kit.html</loc>
@@ -283,10 +379,22 @@
     <loc>https://marcosatanaka.com/sv/press-kit/cent/cent-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/press-kit/cent/cent-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/press-kit/cent/cent-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/press-kit/cent/cent-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/press-kit/cent/cent-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/press-kit/cent/cent-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/press-kit/cent/cent-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/press-kit/musicbox/musicbox-press-kit.html</loc>
@@ -302,6 +410,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/press-kit/musicbox/musicbox-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/press-kit/musicbox/musicbox-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/press-kit/musicbox/musicbox-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/press-kit/musicbox/musicbox-press-kit.html</loc>
@@ -331,10 +445,22 @@
     <loc>https://marcosatanaka.com/sv/press-kit/musicbox/musicbox-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/press-kit/musicbox/musicbox-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/press-kit/musicbox/musicbox-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/press-kit/musicbox/musicbox-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/press-kit/musicbox/musicbox-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/press-kit/musicbox/musicbox-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/press-kit/musicbox/musicbox-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/press-kit/musicharbor/musicharbor-press-kit.html</loc>
@@ -350,6 +476,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/press-kit/musicharbor/musicharbor-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/press-kit/musicharbor/musicharbor-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/press-kit/musicharbor/musicharbor-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/press-kit/musicharbor/musicharbor-press-kit.html</loc>
@@ -379,10 +511,22 @@
     <loc>https://marcosatanaka.com/sv/press-kit/musicharbor/musicharbor-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/press-kit/musicharbor/musicharbor-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/press-kit/musicharbor/musicharbor-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/press-kit/musicharbor/musicharbor-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/press-kit/musicharbor/musicharbor-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/press-kit/musicharbor/musicharbor-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/press-kit/musicharbor/musicharbor-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/press-kit/musicsmart/musicsmart-press-kit.html</loc>
@@ -398,6 +542,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/press-kit/musicsmart/musicsmart-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/press-kit/musicsmart/musicsmart-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/press-kit/musicsmart/musicsmart-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/press-kit/musicsmart/musicsmart-press-kit.html</loc>
@@ -427,10 +577,22 @@
     <loc>https://marcosatanaka.com/sv/press-kit/musicsmart/musicsmart-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/press-kit/musicsmart/musicsmart-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/press-kit/musicsmart/musicsmart-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/press-kit/musicsmart/musicsmart-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/press-kit/musicsmart/musicsmart-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/press-kit/musicsmart/musicsmart-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/press-kit/musicsmart/musicsmart-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/press-kit/play/play-press-kit.html</loc>
@@ -446,6 +608,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/press-kit/play/play-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/press-kit/play/play-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/press-kit/play/play-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/press-kit/play/play-press-kit.html</loc>
@@ -475,10 +643,22 @@
     <loc>https://marcosatanaka.com/sv/press-kit/play/play-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/press-kit/play/play-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/press-kit/play/play-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/press-kit/play/play-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/press-kit/play/play-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/press-kit/play/play-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/press-kit/play/play-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/ar/press-kit/score/score-press-kit.html</loc>
@@ -494,6 +674,12 @@
   </url>
   <url>
     <loc>https://marcosatanaka.com/fr/press-kit/score/score-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/hi/press-kit/score/score-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/id/press-kit/score/score-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/it/press-kit/score/score-press-kit.html</loc>
@@ -523,10 +709,22 @@
     <loc>https://marcosatanaka.com/sv/press-kit/score/score-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/th/press-kit/score/score-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/tr/press-kit/score/score-press-kit.html</loc>
   </url>
   <url>
+    <loc>https://marcosatanaka.com/uk/press-kit/score/score-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/vi/press-kit/score/score-press-kit.html</loc>
+  </url>
+  <url>
     <loc>https://marcosatanaka.com/zh-cn/press-kit/score/score-press-kit.html</loc>
+  </url>
+  <url>
+    <loc>https://marcosatanaka.com/zh-hant/press-kit/score/score-press-kit.html</loc>
   </url>
   <url>
     <loc>https://marcosatanaka.com/blog/creative-selection.html</loc>
