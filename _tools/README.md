@@ -14,6 +14,12 @@ The current site languages cover the homepage, app catalog, previous work, bio, 
 
 Preserve the author’s voice, product names, factual claims, and release dates. Translate titles, descriptions, social metadata, meaningful image descriptions, and accessible control labels. Keep quoted prices in their original market and currency, label US prices clearly, and verify any new local price with an authoritative source. Flag conflicting source facts in the handoff.
 
+Write each page as an editor addressing a native speaker of that language. Read the whole English passage to understand what the author means, then choose the phrasing, word order, and level of formality a local reader would expect. Translate a sentence as a unit even when a link or emphasis splits it across HTML elements. Keep first-person recollections personal and attributed quotations faithful to their speakers.
+
+Check feature names against the app’s localized interface when available. Use those names for buttons, menus, and actions, and use idiomatic language in the surrounding prose. For screenshot descriptions, identify what the screen shows. Distinguish a button the reader can see from an instruction to press it. Preserve artist names, album titles, and the search query shown in an image.
+
+Before publishing, read every page in the target language on its own, including navigation, image descriptions, tables, and sharing metadata. Rewrite awkward passages, then compare them with the English for facts, tone, omissions, and accidental additions. Apply the same review to any machine-generated draft. Link checks and language detection verify technical properties only.
+
 Keep App Store IDs, external destinations, download targets, and fragment IDs. Reuse shared screenshots and the document icon in `images/press-kit-icon.svg` for translated press-kit badges. Use plain resource titles for cross-language links, without a repeated language suffix.
 
 Check the native footer language selector on a homepage and a nested page, including its ordinary links with JavaScript disabled. Test both the local server and an HTML file opened from disk. Verify that each translated page lists the same versions in its selector and reciprocal hreflang links, has its own absolute canonical URL, and appears in `sitemap.xml`. Homepage canonicals end in a slash.
