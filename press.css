@@ -466,3 +466,22 @@
   width: 45px;
   height: 45px;
 }
+
+@media (max-width: 480px) {
+  html:lang(pt-BR) .press-content-column .table {
+    font-size: 0.875rem;
+    word-break: normal;
+  }
+
+  html:lang(pt-BR) .press-content-column .table :is(th, td) {
+    padding: 0.45em 0.3em;
+    hyphens: auto;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 480px) {
+  html:lang(pt-BR) .press-content-column .table thead th {
+    hyphens: none;
+    overflow-wrap: normal;
+  }
+}

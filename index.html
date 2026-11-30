@@ -7,7 +7,6 @@
     <meta name="keywords" content="new, music, release, iOS, iPadOS, macOS, app">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="canonical" href="https://marcosatanaka.com/">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Marcos Tanaka, Apple Developer">
@@ -104,6 +103,9 @@
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="press.css">
     <script defer src="https://use.fontawesome.com/releases/v5.1.0/js/all.js"></script>
+    <link rel="canonical" href="https://marcosatanaka.com/">
+    <link rel="alternate" hreflang="en" href="https://marcosatanaka.com/">
+    <link rel="alternate" hreflang="pt-BR" href="https://marcosatanaka.com/pt-br/">
 </head>
 
 <body>
@@ -154,7 +156,7 @@
                             </div>
                         </div>
                         <a href="https://apps.apple.com/us/app/musicharbor/id1440405750">
-                            <img alt="Download MusicHarbor on the App Store" src="images/app-store-white-badge.svg">
+                            <img class="app-store-badge" alt="Download MusicHarbor on the App Store" src="images/app-store-badges/en-us/white.svg">
                         </a>
                         <a href="press-kit/musicharbor/musicharbor-press-kit.html">
                             <img alt="Access MusicHarbor’s Press Kit" src="images/press-kit-badge.svg">
@@ -360,7 +362,7 @@
                             </div>
                         </div>
                         <a href="https://apps.apple.com/us/app/id1596506190">
-                            <img alt="Download Play on App Store" class="download" src="images/app-store-badge.svg">
+                            <img class="app-store-badge" alt="Download Play on App Store" src="images/app-store-badges/en-us/black.svg">
                         </a>
                         <a href="press-kit/play/play-press-kit.html">
                             <img alt="Access Play’s Press Kit" src="images/press-kit-dark-badge.svg">
@@ -538,7 +540,7 @@
                             </div>
                         </div>
                         <a href="https://apps.apple.com/us/app/musicsmart/id1512195368">
-                            <img alt="Download MusicSmart on the App Store" class="download" src="images/app-store-white-badge.svg">
+                            <img class="app-store-badge" alt="Download MusicSmart on the App Store" src="images/app-store-badges/en-us/white.svg">
                         </a>
                         <a href="press-kit/musicsmart/musicsmart-press-kit.html">
                             <img alt="Access MusicSmart’s Press Kit" src="images/press-kit-badge.svg">
@@ -720,7 +722,7 @@
                             </div>
                         </div>
                         <a href="https://apps.apple.com/us/app/id1614730313">
-                            <img alt="Download MusicBox on App Store" class="download" src="images/app-store-badge.svg">
+                            <img class="app-store-badge" alt="Download MusicBox on App Store" src="images/app-store-badges/en-us/black.svg">
                         </a>
                         <a href="press-kit/musicbox/musicbox-press-kit.html">
                             <img alt="Access MusicBox’s Press Kit" src="images/press-kit-dark-badge.svg">
@@ -933,6 +935,19 @@
                 </div>
             </div>
         </div>
+        <nav class="language-switcher" aria-label="Language">
+            <label hidden>Language
+                <select autocomplete="off">
+                    <option lang="en" value="index.html" selected>English</option>
+                    <option lang="pt-BR" value="pt-br/index.html">Português (Brasil)</option>
+                </select>
+            </label>
+            <div class="language-links">
+                <span lang="en" aria-current="page">English</span>
+                <a href="pt-br/index.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+            </div>
+            <script src="language-switcher.js"></script>
+        </nav>
     </footer>
 
     <script>
