@@ -411,7 +411,8 @@ footer {
   font-weight: 600;
 }
 
-.app-store-badge {
+.app-store-badge,
+.press-kit-badge {
   height: 40px;
   width: auto;
   margin: 10px;
